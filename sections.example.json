@@ -1,0 +1,6 @@
+{
+  "_comment": "Optional manual override. Keys are 0-based section indexes, values are start times in seconds. Times snap to the nearest bar. Unlisted sections keep their auto-allocated starts, then get pushed or clipped so the timeline stays in order. The end of section i is the start of section i+1 (or the track duration). Delete _comment before use if you like; keys starting with _ are ignored.",
+  "0": 0.0,
+  "1": 12.8,
+  "2": 16.0
+}
